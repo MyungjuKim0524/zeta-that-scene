@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "그때 그 장면 for zeta",
+  "version": "1.0.0",
+  "description": "캐릭터가 잊은 순간, 우리가 함께한 진짜 장면이 떠오릅니다.",
+  "permissions": [
+    "storage",
+    "unlimitedStorage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://zeta-ai.io/*",
+        "https://*.zeta-ai.io/*",
+        "https://*.pingpong.ai/*"
+      ],
+      "js": [
+        "src/room.js",
+        "src/zeta-page.js",
+        "src/search.js",
+        "src/narration.js",
+        "src/store.js",
+        "src/history.js",
+        "src/ui.js",
+        "src/main.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}
